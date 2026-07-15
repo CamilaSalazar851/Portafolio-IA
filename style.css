@@ -26,8 +26,8 @@ html {
   position: fixed;
   top: 0;
   left: 0;
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  height: 100%;
   z-index: 0;
 }
 
@@ -45,6 +45,7 @@ body {
   font-family: 'Inter', sans-serif;
   padding-left: 60px;
   min-height: 100vh;
+  overflow-x: hidden;
 }
 
 .gutter {
@@ -103,6 +104,8 @@ body {
   display: flex;
   gap: 4px;
   overflow-x: auto;
+  flex: 1;
+  min-width: 0;
 }
 
 .tab {
@@ -156,6 +159,7 @@ main {
   font-weight: 500;
   line-height: 1.5;
   margin-bottom: 20px;
+  overflow-wrap: break-word;
 }
 
 .prompt {
@@ -196,6 +200,7 @@ main {
 .acciones-hero {
   display: flex;
   gap: 16px;
+  flex-wrap: wrap;
 }
 
 .boton-primario {
@@ -433,10 +438,15 @@ main {
 
   .topbar {
     left: 0;
+    padding: 0 16px;
+    gap: 16px;
   }
 
   .statusbar {
     left: 0;
+    gap: 14px;
+    padding: 0 14px;
+    font-size: 11px;
   }
 
   .pantalla {
@@ -444,10 +454,24 @@ main {
   }
 
   .titulo-hero {
-    font-size: 24px;
+    font-size: 22px;
   }
 
   .subtitulo {
-    font-size: 22px;
+    font-size: 20px;
+  }
+
+  .titulo-seccion {
+    font-size: 28px;
+  }
+
+  .boton-primario,
+  .boton-secundario {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+
+  .enlace-contacto {
+    min-width: 100%;
   }
 }
